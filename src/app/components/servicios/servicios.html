@@ -1,0 +1,15 @@
+<section class="servicios">
+  <h2>Servicios</h2>
+  <p>Explora nuestra galería y nuestro blog de publicaciones.</p>
+
+  <!-- Subnavegación: rutas hijas bajo /servicios -->
+  <nav class="subnav" aria-label="Secciones de servicios">
+    <a routerLink="galeria" routerLinkActive="activo">Galería</a>
+    <a routerLink="blog" routerLinkActive="activo">Blog</a>
+  </nav>
+
+  <!-- Contenido dinámico según la ruta hija activa -->
+  <div class="contenido-ruta">
+    <router-outlet></router-outlet>
+  </div>
+</section>
